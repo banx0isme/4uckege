@@ -1,18 +1,18 @@
-# Diagnostic Report
+# Отчет По Диагностике
 
-Status: empty until the first diagnostic is completed.
+Статус: пусто до завершения первой диагностики.
 
-## Latest Diagnostic
+## Последняя Диагностика
 
-- Date:
-- Diagnostic file:
-- Mode:
-- Total score:
-- Summary:
+- Дата:
+- Файл диагностики:
+- Режим:
+- Общий балл:
+- Краткий вывод:
 
-## Line Results
+## Результаты По Линиям
 
-| EGE line | Topic | Task ID | Score | Time | Hint used | Main issue | Next action |
+| Линия ЕГЭ | Тема | ID задачи | Балл | Время | Подсказка | Главная проблема | Следующее действие |
 |---:|---|---|---:|---|---|---|---|
 | 1 | Планиметрия 1 |  |  |  |  |  |  |
 | 2 | Векторы |  |  |  |  |  |  |
@@ -27,18 +27,17 @@ Status: empty until the first diagnostic is completed.
 | 11 | Анализ графика |  |  |  |  |  |  |
 | 12 | Поиск экстремума |  |  |  |  |  |  |
 
-## Weak Spots
+## Слабые Места
 
-- 
+-
 
-## Strong Spots
+## Сильные Места
 
-- 
+-
 
-## First Plan Decision
+## Первое Решение По Плану
 
-- Start stage:
-- First two-week focus:
-- What to postpone:
-- Reason:
-
+- Стартовая фаза:
+- Фокус первых двух недель:
+- Что отложить:
+- Причина:

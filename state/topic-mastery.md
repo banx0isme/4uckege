@@ -1,27 +1,26 @@
-# Topic Mastery
+# Освоение Тем
 
-This file is a snapshot of topic strength. Update after diagnostics, checkpoints, and weekly review.
+Этот файл показывает текущую силу по темам. Обновлять после диагностики, чекпоинтов и недельных обзоров.
 
-Status scale:
+Шкала статусов:
 
-- `unknown`: not diagnosed
-- `red`: cannot solve baseline tasks
-- `yellow`: understands partially, repeated mistakes
-- `green`: stable on standard tasks
-- `blue`: stable under mixed review and exam-like pressure
+- `unknown`: еще не диагностировано
+- `red`: не решает базовые задачи
+- `yellow`: понимает частично, есть повторяющиеся ошибки
+- `green`: стабилен на стандартных задачах
+- `blue`: стабилен в смешанной практике и под экзаменационным давлением
 
-## Mastery Table
+## Таблица Освоения
 
-| Topic | Status | Evidence | Last checked | Next action |
+| Тема | Статус | Доказательство | Последняя проверка | Следующее действие |
 |---|---|---|---|---|
-| Expressions and transformations | unknown | | | diagnose |
-| Equations | unknown | | | diagnose |
-| Inequalities | unknown | | | diagnose |
-| Functions, derivative, integral | unknown | | | diagnose |
-| Text and applied tasks | unknown | | | diagnose |
-| Probability and statistics | unknown | | | diagnose |
-| Planimetry | unknown | | | diagnose |
-| Stereometry | unknown | | | diagnose |
-| Parameters | unknown | | | diagnose later |
-| Nonstandard tasks | unknown | | | diagnose later |
-
+| Вычисления и преобразования | unknown | | | диагностировать |
+| Уравнения | unknown | | | диагностировать |
+| Неравенства | unknown | | | диагностировать |
+| Функции, производная, интеграл | unknown | | | диагностировать |
+| Текстовые и прикладные задачи | unknown | | | диагностировать |
+| Вероятность и статистика | unknown | | | диагностировать |
+| Планиметрия | unknown | | | диагностировать |
+| Стереометрия | unknown | | | диагностировать |
+| Параметры | unknown | | | диагностировать позже |
+| Нестандартные задачи | unknown | | | диагностировать позже |

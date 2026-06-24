@@ -1,43 +1,42 @@
-# Study Plan
+# Учебный План
 
-Status: draft until onboarding and diagnostic session are complete.
+Статус: черновик до завершения онбординга и диагностики.
 
-## Current Plan State
+## Текущее Состояние Плана
 
-- Active phase:
-- Active topic:
-- Current goal:
-- Next checkpoint:
-- Last updated:
+- Активная фаза:
+- Активная тема:
+- Текущая цель:
+- Следующий чекпоинт:
+- Последнее обновление:
 
-## Plan Principles
+## Принципы Плана
 
-1. Move forward only after a checkpoint is passed.
-2. If a weak spot repeats, insert a repair block before the next topic.
-3. Every week must include mixed review.
-4. New theory must be followed by practice from the relevant topic.
-5. The plan can change, but every change must be recorded in `plan-adjustments.md`.
+1. Двигаться дальше только после прохождения чекпоинта.
+2. Если слабое место повторяется, вставлять блок исправления перед следующей темой.
+3. Каждую неделю должно быть смешанное повторение.
+4. Новая теория должна сразу подкрепляться практикой по релевантной теме.
+5. План может меняться, но каждое изменение фиксируется в `plan-adjustments.md`.
 
-## Active Track
+## Активный Трек
 
-| Order | Phase | Topic | Status | Checkpoint | Notes |
+| Порядок | Фаза | Тема | Статус | Чекпоинт | Заметки |
 |---:|---|---|---|---|---|
-| 1 | Onboarding | Diagnostic | pending | Diagnostic report created | |
-| 2 | Base | Algebra foundation | pending | Basic transformations are stable | |
-| 3 | Base | Equations | pending | Method choice and answer checks are stable | |
-| 4 | Base | Inequalities | pending | Method of intervals and answer notation are stable | |
-| 5 | Base | Functions and derivative | pending | Graphs, derivative, extrema are stable | |
-| 6 | Base | Text and applied tasks | pending | Model building is stable | |
-| 7 | Base | Probability and statistics | pending | Standard probability types are stable | |
-| 8 | Base | Geometry minimum | pending | Planimetry/stereometry baseline is stable | |
-| 9 | 80+ | Advanced part | pending | Part 2 priorities selected | |
+| 1 | Онбординг | Диагностика | pending | Создан отчет диагностики | |
+| 2 | База | Алгебраический фундамент | pending | Базовые преобразования стабильны | |
+| 3 | База | Уравнения | pending | Выбор метода и проверка ответа стабильны | |
+| 4 | База | Неравенства | pending | Метод интервалов и запись ответа стабильны | |
+| 5 | База | Функции и производная | pending | Графики, производная и экстремумы стабильны | |
+| 6 | База | Текстовые и прикладные задачи | pending | Построение модели стабильно | |
+| 7 | База | Вероятность и статистика | pending | Стандартные типы вероятности стабильны | |
+| 8 | База | Геометрический минимум | pending | База планиметрии/стереометрии стабильна | |
+| 9 | 80+ | Сложная часть | pending | Выбраны приоритеты части 2 | |
 
-## Checkpoint Rule
+## Правило Чекпоинта
 
-A topic is considered passed only if:
+Тема считается пройденной только если:
 
-- the learner can explain the main idea in their own words;
-- solves representative tasks without the same repeated mistake;
-- reaches at least `80%` on a small topic check or passes a domain-owner-approved threshold;
-- mistakes are logged and no critical gap remains open.
-
+- ученик может объяснить главную идею своими словами;
+- решает типовые задачи без той же повторяющейся ошибки;
+- набирает не менее `80%` на небольшом тематическом контроле или проходит порог, утвержденный владельцем предметной области;
+- ошибки занесены в журнал и нет открытого критического пробела.

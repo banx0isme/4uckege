@@ -1,236 +1,236 @@
-# Gentleman Set Track
+# Трек Джентльменского Набора
 
-Status: draft. Domain owner must approve.
+Статус: черновик. Должен быть подтвержден владельцем предметной области.
 
-This is the internal MVP track for bringing the learner's standard EGE profile math tasks to automatic performance.
+Это внутренний MVP-трек для доведения стандартных задач ЕГЭ по профильной математике до автоматизма.
 
-## Source Basis
+## Основа Источников
 
-Primary source:
+Основной источник:
 
 - `materials/_official-exam-rules/fipi_2026_math_self_prep_recommendations.txt`
 
-Relevant source facts:
+Факты из источников:
 
-- EGE 2026 profile math KIM has 19 tasks in two parts.
-- Part 1 contains 12 short-answer tasks.
-- FIPI describes tasks `1-4, 6-8` as basic level and tasks `5, 9-12` as increased level.
-- FIPI recommends thematic repetition and gives topic-to-task mappings.
-- Part 2 contains 7 extended-answer tasks.
-- Lines `13, 15, 16` are algebra/calculus extended-answer tasks of increased difficulty.
-- Lines `14, 17` are geometry extended-answer tasks and should come after stable part 1 geometry.
+- КИМ ЕГЭ 2026 по профильной математике содержит 19 заданий в двух частях.
+- Часть 1 содержит 12 заданий с кратким ответом.
+- ФИПИ описывает задания `1-4, 6-8` как базовый уровень, а задания `5, 9-12` как повышенный уровень.
+- ФИПИ рекомендует тематическое повторение и дает связки тем с линиями заданий.
+- Часть 2 содержит 7 заданий с развернутым ответом.
+- Линии `13, 15, 16` - алгебраические/аналитические задания с развернутым ответом повышенного уровня.
+- Линии `14, 17` - геометрические задания с развернутым ответом; к ним нужно переходить после стабильной геометрии первой части.
 
-## Definition For This Repository
+## Определение В Этом Репозитории
 
-In this repository, "джентльменский набор" means:
+В этом репозитории "джентльменский набор" означает:
 
-1. Full automatic performance on part 1: tasks `1-12`.
-2. First high-yield extension: tasks `13`, `15`, `16`.
-3. Geometry extension: tasks `14`, `17`, only after part 1 geometry is stable.
-4. Advanced/optional extension: tasks `18`, `19`, after the automatic core is stable.
+1. Полный автоматизм по первой части: задания `1-12`.
+2. Первый высокоценный добор: задания `13`, `15`, `16`.
+3. Геометрическое расширение: задания `14`, `17`, только после стабильной геометрии первой части.
+4. Продвинутый/опциональный добор: задания `18`, `19`, после устойчивой базы.
 
-This is not an official FIPI term.
+Это не официальный термин ФИПИ.
 
-## Automation Criteria
+## Критерии Автоматизма
 
-A line is considered automatic only if the learner:
+Линия считается доведенной до автоматизма только если ученик:
 
-- solves representative tasks without theory lookup;
-- can explain the method briefly;
-- reaches at least `90%` accuracy in blocked practice;
-- reaches at least `85%` accuracy in mixed practice;
-- average solution time is stable and realistic for exam conditions;
-- repeated mistakes are not active in `state/error-log.md`.
+- решает типовые задачи без подглядывания в теорию;
+- может коротко объяснить метод;
+- достигает минимум `90%` точности в тематической практике;
+- достигает минимум `85%` точности в смешанной практике;
+- держит стабильное и реалистичное для экзамена время решения;
+- не имеет активных повторяющихся ошибок по этой линии в `state/error-log.md`.
 
-## Base Order
+## Базовый Порядок
 
-### Stage 0: Diagnostic
+### Этап 0: Диагностика
 
-Purpose:
+Цель:
 
-- identify current arithmetic, algebra, geometry, and probability gaps;
-- create learner profile;
-- mark initial statuses in `state/topic-mastery.md`.
+- выявить текущие пробелы в арифметике, алгебре, геометрии и вероятности;
+- создать профиль ученика;
+- поставить начальные статусы в `state/topic-mastery.md`.
 
-Practice lines:
+Линии практики:
 
-- sample from `1-12`;
-- do not start extended-answer training yet.
+- выборка из `1-12`;
+- задания с развернутым ответом пока не начинать.
 
-Diagnostic protocol:
+Протокол диагностики:
 
 - `diagnostics/gentleman-set-diagnostic.md`
 
-### Stage 1: Calculation And Algebra Engine
+### Этап 1: Вычислительно-Алгебраический Двигатель
 
-Goal:
+Цель:
 
-- remove calculation and transformation friction.
+- убрать трение в вычислениях и преобразованиях.
 
-Main lines:
+Основные линии:
 
-- `7`: computations and transformations;
-- `6`: equations;
-- support for `9`, `11`, `12`, `13`, `15`.
+- `7`: вычисления и преобразования;
+- `6`: уравнения;
+- поддержка для `9`, `11`, `12`, `13`, `15`.
 
-Theory locators:
+Локаторы теории:
 
 - `materials/by-topic/01_expressions/theory/algebraic_expressions_locator.md`
 - `materials/by-topic/03_equations/theory/equations_locator.md`
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/01_expressions/practice/fipi_open_bank_2026_07_expressions_transformations.md`
 - `materials/by-topic/03_equations/practice/fipi_open_bank_2026_06_equations_1.md`
 
-### Stage 2: Functions And Derivative Short Answer
+### Этап 2: Функции И Производная В Первой Части
 
-Goal:
+Цель:
 
-- make graph/derivative/extremum tasks automatic.
+- довести графики, производную и экстремумы до автоматизма.
 
-Main lines:
+Основные линии:
 
-- `8`: derivative and graph;
-- `11`: graph analysis;
-- `12`: extremum search.
+- `8`: производная и график;
+- `11`: анализ графика;
+- `12`: поиск экстремума.
 
-Theory locator:
+Локатор теории:
 
 - `materials/by-topic/05_functions_derivatives_integrals/theory/functions_derivatives_integrals_locator.md`
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_08_derivative_graph.md`
 - `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_11_graph_analysis.md`
 - `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_12_extremum_search.md`
 
-### Stage 3: Probability
+### Этап 3: Вероятность
 
-Goal:
+Цель:
 
-- make probability tasks automatic.
+- довести вероятностные задачи до автоматизма.
 
-Main lines:
+Основные линии:
 
-- `4`: probability 1;
-- `5`: probability 2.
+- `4`: вероятность 1;
+- `5`: вероятность 2.
 
-Theory locator:
+Локатор теории:
 
 - `materials/by-topic/06_probability_statistics/theory/probability_statistics_locator.md`
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/06_probability_statistics/practice/fipi_open_bank_2026_04_probability_1.md`
 - `materials/by-topic/06_probability_statistics/practice/fipi_open_bank_2026_05_probability_2.md`
 
-### Stage 4: Text, Applied, And Financial Models
+### Этап 4: Текстовые, Прикладные И Финансовые Модели
 
-Goal:
+Цель:
 
-- learn to translate conditions into equations/models quickly.
+- научиться быстро переводить условия в уравнения и модели.
 
-Main lines:
+Основные линии:
 
-- `9`: applied tasks;
-- `10`: text tasks;
+- `9`: прикладные задачи;
+- `10`: текстовые задачи;
 
-Support line:
+Поддерживающая линия:
 
-- `16`: financial/text extended task, trained fully after part 1 automation.
+- `16`: финансовая/текстовая задача с развернутым ответом, полноценно тренируется после автоматизации первой части.
 
-Theory locators:
+Локаторы теории:
 
 - `materials/by-topic/02_text_tasks/official/fipi_2026_text_tasks.txt`
 - `materials/by-topic/03_equations/theory/equations_locator.md`
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_09_applied_tasks.md`
 - `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_10_text_tasks.md`
 - `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_16_financial_tasks.md`
 
-### Stage 5: Geometry Part 1
+### Этап 5: Геометрия Первой Части
 
-Goal:
+Цель:
 
-- make standard geometry short-answer lines automatic.
+- довести стандартные геометрические линии с кратким ответом до автоматизма.
 
-Main lines:
+Основные линии:
 
-- `1`: planimetry 1;
-- `2`: vectors;
-- `3`: stereometry 1.
+- `1`: планиметрия 1;
+- `2`: векторы;
+- `3`: стереометрия 1.
 
-Theory locators:
+Локаторы теории:
 
 - `materials/by-topic/07_geometry/theory/planimetry_locator.md`
 - `materials/by-topic/07_geometry/theory/stereometry_locator.md`
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_01_planimetry_1.md`
 - `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_02_vectors.md`
 - `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_03_stereometry_1.md`
 
-### Stage 6: Mixed Part 1 Automation
+### Этап 6: Смешанная Автоматизация Первой Части
 
-Goal:
+Цель:
 
-- solve tasks `1-12` in mixed order without topic labels.
+- решать задания `1-12` в смешанном порядке без подсказки по теме.
 
-Rules:
+Правила:
 
-- every session includes mixed short-answer practice;
-- every repeated error goes to `state/error-log.md`;
-- if a line falls below threshold, return to blocked practice for that line.
+- каждая сессия включает смешанную практику с кратким ответом;
+- каждая повторяющаяся ошибка попадает в `state/error-log.md`;
+- если линия падает ниже порога, вернуться к тематической практике по этой линии.
 
-### Stage 7: First Extended-Answer Extension
+### Этап 7: Первый Добор Развернутой Части
 
-Goal:
+Цель:
 
-- add high-yield part 2 lines after part 1 is stable.
+- добавить высокоценные линии части 2 после стабилизации первой части.
 
-Main lines:
+Основные линии:
 
-- `13`: equation with root selection;
-- `15`: inequality;
-- `16`: financial/text extended task.
+- `13`: уравнение с отбором корней;
+- `15`: неравенство;
+- `16`: финансовая/текстовая задача с развернутым ответом.
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/03_equations/practice/fipi_open_bank_2026_13_equations_2.md`
 - `materials/by-topic/04_inequalities/practice/fipi_open_bank_2026_15_inequalities.md`
 - `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_16_financial_tasks.md`
 
-### Stage 8: Geometry Extension
+### Этап 8: Геометрическое Расширение
 
-Goal:
+Цель:
 
-- add geometry part 2 only after geometry part 1 is stable.
+- добавить геометрию части 2 только после стабильной геометрии первой части.
 
-Main lines:
+Основные линии:
 
-- `14`: stereometry 2;
-- `17`: planimetry 2.
+- `14`: стереометрия 2;
+- `17`: планиметрия 2.
 
-Practice locators:
+Локаторы практики:
 
 - `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_14_stereometry_2.md`
 - `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_17_planimetry_2.md`
 
-### Stage 9: Advanced Optional
+### Этап 9: Продвинутый Опциональный Блок
 
-Main lines:
+Основные линии:
 
-- `18`: parameters;
-- `19`: nonstandard tasks.
+- `18`: параметры;
+- `19`: нестандартные задачи.
 
-These are not part of the initial automation MVP.
+Это не часть начального MVP автоматизации.
 
-## Plan Correction Rule
+## Правило Коррекции Плана
 
-Use `docs/student-journal-and-plan-loop.md`.
+Использовать `docs/student-journal-and-plan-loop.md`.
 
-Do not move to the next stage only because the calendar says so. Move when evidence in `state/topic-mastery.md`, `state/error-log.md`, and `state/progress-log.md` supports it.
+Не переходить к следующей стадии только потому, что так сказал календарь. Переходить, когда доказательства в `state/topic-mastery.md`, `state/error-log.md` и `state/progress-log.md` это подтверждают.

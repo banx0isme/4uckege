@@ -1,95 +1,94 @@
-# Student Journal And Plan Loop
+# Журнал Ученика И Цикл Плана
 
-This document defines how Codex should move the learner through the plan and adjust it.
+Этот документ описывает, как Codex должен вести ученика по плану и корректировать маршрут.
 
-## Core Idea
+## Главная Идея
 
-The plan is not a fixed route. It is a controlled loop:
+План - не жесткая линия. Это управляемый цикл:
 
-1. diagnose;
-2. teach;
-3. practice;
-4. check;
-5. log;
-6. adjust;
-7. repeat.
+1. диагностировать;
+2. объяснить;
+3. отработать;
+4. проверить;
+5. зафиксировать;
+6. скорректировать;
+7. повторить.
 
-## Session Loop
+## Цикл Сессии
 
-Every session must end with a state update.
+Каждая сессия должна заканчиваться обновлением состояния.
 
-1. Choose topic from `state/study-plan.md`.
-2. Open relevant theory locator from `materials/by-topic/theory-index.md`.
-3. Open relevant practice locator from `materials/by-topic/practice-index-fipi-open-bank-2026.md`.
-4. Run the session.
-5. Update `state/student-journal.md`.
-6. Update `state/error-log.md`.
-7. Update `state/progress-log.md`.
-8. Update `state/topic-mastery.md`.
-9. If plan changes, update `state/study-plan.md` and `state/plan-adjustments.md`.
+1. Выбрать тему из `state/study-plan.md`.
+2. Открыть релевантный локатор теории из `materials/by-topic/theory-index.md`.
+3. Открыть релевантный локатор практики из `materials/by-topic/practice-index-fipi-open-bank-2026.md`.
+4. Провести сессию.
+5. Обновить `state/student-journal.md`.
+6. Обновить `state/error-log.md`.
+7. Обновить `state/progress-log.md`.
+8. Обновить `state/topic-mastery.md`.
+9. Если план изменился, обновить `state/study-plan.md` и `state/plan-adjustments.md`.
 
-## Movement Rules
+## Правила Движения
 
-### Move Forward
+### Двигаться Дальше
 
-Move to the next topic only if:
+Переходить к следующей теме только если:
 
-- checkpoint is passed;
-- no critical repeated mistake remains active;
-- learner can solve representative tasks without heavy hints;
-- topic status is at least `green` in `state/topic-mastery.md`.
+- чекпоинт пройден;
+- нет активной критической повторяющейся ошибки;
+- ученик решает типовые задачи без тяжелых подсказок;
+- статус темы не ниже `green` в `state/topic-mastery.md`.
 
-### Stay
+### Оставаться На Теме
 
-Stay on the topic if:
+Оставаться на теме, если:
 
-- the learner understands theory but makes unstable mistakes;
-- accuracy is below checkpoint threshold;
-- mistakes are varied but not yet patterned.
+- ученик понимает теорию, но ошибки еще нестабильны;
+- точность ниже порога чекпоинта;
+- ошибки разные и еще не сложились в устойчивый паттерн.
 
-### Insert Repair Block
+### Вставить Блок Исправления
 
-Insert a repair block if:
+Вставлять блок исправления, если:
 
-- the same error appears `3` times;
-- a prerequisite topic blocks the current topic;
-- the learner can imitate examples but fails mixed tasks.
+- одна и та же ошибка появляется `3` раза;
+- тема-предпосылка блокирует текущую тему;
+- ученик может повторить пример, но проваливается на смешанных задачах.
 
-### Move Back
+### Вернуться Назад
 
-Move back to a prerequisite if:
+Возвращаться к предпосылке, если:
 
-- the current topic fails because of an older gap;
-- the learner cannot explain the prerequisite;
-- mixed review shows that the old topic has degraded to `red` or `yellow`.
+- текущая тема ломается из-за старого пробела;
+- ученик не может объяснить нужную базовую тему;
+- смешанное повторение показывает, что старая тема просела до `red` или `yellow`.
 
-### Accelerate
+### Ускоряться
 
-Accelerate only if:
+Ускоряться только если:
 
-- topic status is `green` or `blue`;
-- checkpoint is passed quickly;
-- mixed review confirms stability.
+- статус темы `green` или `blue`;
+- чекпоинт пройден быстро;
+- смешанное повторение подтверждает устойчивость.
 
-## Weekly Review
+## Недельный Обзор
 
-Once per week, Codex must produce a short review:
+Раз в неделю Codex должен делать короткий обзор:
 
-- what was learned;
-- what became stronger;
-- what still fails;
-- which mistakes repeated;
-- what changes in the next week.
+- что изучено;
+- что стало сильнее;
+- что все еще проседает;
+- какие ошибки повторялись;
+- что меняется на следующей неделе.
 
-## Plan Adjustment Record
+## Запись Изменения Плана
 
-Every plan change must include evidence. Do not change the plan silently.
+Каждое изменение плана должно иметь доказательство. Не менять план молча.
 
-Required fields:
+Обязательные поля:
 
-- previous plan;
-- trigger;
-- evidence;
-- change;
-- review date.
-
+- предыдущий план;
+- триггер;
+- доказательство;
+- изменение;
+- дата пересмотра.

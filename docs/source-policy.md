@@ -1,85 +1,84 @@
-# Source Policy
+# Политика Источников
 
-The tutor must never treat all materials as equally trustworthy.
+Цель этой политики - не дать Codex выдумывать ЕГЭ-правила, критерии и теорию.
 
-## Priority Levels
+## Уровни Источников
 
-### P0: Official Exam Rules
+### P0: Официальные Правила Экзамена
 
-Examples:
+Примеры:
 
-- FIPI demo variants;
-- specifications;
-- codifiers;
-- official scoring criteria;
-- official changes for the exam year.
+- спецификация ФИПИ;
+- кодификатор ФИПИ;
+- демоверсия;
+- официальные критерии оценивания;
+- официальные изменения КИМ.
 
-Use for:
+Использовать для:
 
-- exam structure;
-- scoring;
-- task numbering;
-- answer format;
-- conflict resolution.
+- структуры экзамена;
+- номеров заданий;
+- баллов;
+- критериев;
+- формата ответов;
+- официальных требований.
 
-### P1: Official FIPI Learning Materials
+### P1: Официальные Материалы ФИПИ Для Подготовки
 
-Examples:
+Примеры:
 
-- FIPI self-preparation recommendations;
-- FIPI topic navigator;
-- FIPI open bank references.
+- рекомендации по самостоятельной подготовке;
+- навигатор подготовки;
+- ссылки на открытый банк ФИПИ.
 
-Use for:
+Использовать для:
 
-- topic map;
-- recommended preparation;
-- prerequisite mapping;
-- official examples.
+- карты тем;
+- рекомендуемого повторения;
+- связки "тема -> задание";
+- официальных примеров.
 
-### P2: User Methodics
+### P2: Методики Пользователя
 
-Examples:
+Примеры:
 
-- teacher notes;
-- private lesson plans;
-- custom tracks;
-- collected explanations.
+- заметки преподавателя;
+- планы занятий;
+- авторские треки;
+- собранные объяснения.
 
-Use for:
+Использовать для:
 
-- lesson structure;
-- explanations;
-- sequencing;
-- extra practice.
+- структуры уроков;
+- объяснений;
+- порядка тем;
+- дополнительной практики.
 
-Do not use P2 to override P0.
+Не использовать P2, чтобы переопределять P0.
 
-### P3: Textbooks
+### P3: Учебники
 
-Use for theory and examples when the user has provided the material or a legal source reference.
+Использовать для теории и примеров, если материал есть в репозитории или указан надежный источник.
 
-### P4: External Practice
+### P4: Внешняя Практика
 
-Use only if the user explicitly allows it.
+Использовать только если пользователь явно разрешил.
 
-## Conflict Rule
+## Правило Конфликта
 
-If two sources conflict:
+Если источники конфликтуют:
 
-1. P0 wins.
-2. If P0 is missing, ask for the missing source.
-3. Do not invent or "average" conflicting claims.
+1. P0 побеждает.
+2. Если P0 отсутствует, запросить недостающий источник.
+3. Не выдумывать и не "усреднять" конфликтующие утверждения.
 
-## Copyright Rule
+## Правило Публикации
 
-Do not commit paid textbooks, copyrighted PDFs, scans, or course materials unless redistribution rights are clear.
+В репозитории должны быть только материалы, которые владелец репозитория считает допустимыми для публикации.
 
-The open-source repo should store:
+Если источник нельзя публиковать, хранить вместо него:
 
-- links;
-- metadata;
-- extraction scripts;
-- empty material folders;
-- user instructions.
-
+- ссылку;
+- метаданные;
+- инструкцию по добавлению;
+- пустую папку для локального файла.

@@ -1,44 +1,41 @@
-# Learner Profile
+# Профиль Ученика
 
-Status: not filled yet.
+Статус: еще не заполнен.
 
-This file must be filled after onboarding.
+Этот файл заполняется после онбординга.
 
-## Exam Context
+## Контекст Экзамена
 
-- Exam year:
-- Target score:
-- Minimum acceptable score:
-- Dream score:
-- University/program direction:
-- Time until exam:
+- Год экзамена:
+- Целевой балл:
+- Минимально приемлемый балл:
+- Идеальный балл:
+- Вуз/направление:
+- Время до экзамена:
 
-## Current Level
+## Текущий Уровень
 
-- Last systematic math study:
-- Previous EGE attempts:
-- Approximate current score:
-- Strong topics:
-- Weak topics:
-- Unknown topics:
+- Последние системные занятия математикой:
+- Предыдущие попытки ЕГЭ:
+- Примерный текущий балл:
+- Сильные темы:
+- Слабые темы:
+- Незнакомые темы:
 
-## Time Constraints
+## Ограничения По Времени
 
-- Study days per week:
-- Session length:
-- Weekend availability:
-- Track type:
-- Routine risks:
+- Дней занятий в неделю:
+- Длина занятия:
+- Доступность выходных:
+- Тип трека:
+- Риски для режима:
 
-## Study Preferences
+## Учебные Предпочтения
 
-- Explanation style:
-- Hint policy:
-- Strict grading:
-- Homework:
-- Revision expectations:
+- Стиль объяснений:
+- Политика подсказок:
+- Строгость проверки:
+- Домашние задания:
+- Ожидания по повторению:
 
-## Notes From Domain Owner
-
-- 
-
+## Заметки Владельца Предметной Области

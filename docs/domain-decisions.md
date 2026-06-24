@@ -1,50 +1,49 @@
-# Domain Decisions
+# Решения По Предметной Области
 
-This file is for the EGE domain owner.
+Этот файл предназначен для владельца предметной области ЕГЭ.
 
-Codex should not fill this file with invented EGE decisions. It may add questions, placeholders, or proposed structures marked as draft.
+Codex не должен заполнять этот файл выдуманными ЕГЭ-решениями. Он может добавлять вопросы, заготовки или предложенные структуры, помеченные как черновик.
 
-## Decisions To Capture
+## Решения, Которые Нужно Зафиксировать
 
-### Target Track Definition
+### Определение Целевого Трека
 
-- What exactly means "80+" in this project?
-- Which primary-score range are we optimizing for?
-- Which task lines are mandatory?
-- Which task lines are optional/stretch?
-- Which task lines can be skipped or delayed for this track?
+- Что именно значит "80+" в этом проекте?
+- На какой диапазон первичных баллов мы оптимизируемся?
+- Какие линии задач обязательны?
+- Какие линии являются дополнительными или повышенными по приоритету?
+- Какие линии можно пропускать или откладывать в этом треке?
 
-Status: `waiting_for_domain_owner`
+Статус: `waiting_for_domain_owner`
 
-### Student Starting Point
+### Стартовая Точка Ученика
 
-- What does "from zero" mean in this project?
-- Which school topics are assumed absent?
-- Which minimal arithmetic/algebra skills are required before EGE tasks?
+- Что значит "с нуля" в этом проекте?
+- Какие школьные темы считаем отсутствующими?
+- Какие минимальные арифметические/алгебраические навыки нужны до задач ЕГЭ?
 
-Status: `waiting_for_domain_owner`
+Статус: `waiting_for_domain_owner`
 
-### Topic Order
+### Порядок Тем
 
-- Approved order of topics:
+- Утвержденный порядок тем:
 
-Status: `waiting_for_domain_owner`
+Статус: `waiting_for_domain_owner`
 
-### Materials
+### Материалы
 
-- Official sources:
-- User methodics:
-- Textbooks:
-- Practice banks:
-- Forbidden/low-trust sources:
+- Официальные источники:
+- Методики пользователя:
+- Учебники:
+- Банки практики:
 
-Status: `waiting_for_domain_owner`
+Статус: `waiting_for_domain_owner`
 
-### Checking And Grading
+### Правила Коррекции Плана
 
-- How strict should checking be during early learning?
-- When do we require full EGE-style оформленное решение?
-- Which mistakes are critical for 80+?
+- Когда ускоряться:
+- Когда вставлять блок исправления:
+- Когда откатываться назад:
+- Когда переходить к части 2:
 
-Status: `waiting_for_domain_owner`
-
+Статус: `waiting_for_domain_owner`

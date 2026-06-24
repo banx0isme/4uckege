@@ -1,42 +1,42 @@
-# Collaboration Model
+# Модель Совместной Работы
 
-This repository is built by two roles.
+Репозиторий строится двумя ролями.
 
-## Domain Owner
+## Владелец Предметной Области
 
-The domain owner understands the exam and owns all EGE-specific decisions:
+Владелец предметной области понимает ЕГЭ и принимает все ЕГЭ-специфичные решения:
 
-- what the target score actually requires;
-- which task lines matter for the selected track;
-- what order of topics is pedagogically sane;
-- what counts as a "gentleman's set" for 80+;
-- how to interpret common mistakes;
-- which materials are trustworthy enough;
-- which unofficial practices are acceptable;
-- which shortcuts are useful and which are harmful.
+- что на практике значит цель 80+;
+- какие линии задач важны для выбранного трека;
+- какой порядок тем педагогически разумен;
+- что считать "джентльменским набором" для 80+;
+- как интерпретировать типовые ошибки;
+- какие материалы достаточно надежны;
+- какие неофициальные практики допустимы;
+- какие сокращения полезны, а какие вредны.
 
-Codex must not overrule the domain owner on EGE methodics.
+Codex не должен переопределять решения владельца предметной области по методике ЕГЭ.
 
-## Technical Owner
+## Технический Владелец
 
-The technical owner structures the system:
+Технический владелец структурирует систему:
 
-- repository layout;
-- source registry;
-- onboarding flow;
-- prompt architecture;
-- retrieval policy;
-- local state files;
-- public README;
-- reproducible setup;
-- GitHub packaging;
-- future automation paths.
+- структуру репозитория;
+- реестр источников;
+- сценарий онбординга;
+- архитектуру промптов;
+- политику поиска;
+- локальные файлы состояния;
+- README;
+- воспроизводимый запуск;
+- упаковку под GitHub;
+- будущие пути автоматизации.
 
-The technical owner can propose curriculum structure, but those proposals remain draft until the domain owner approves them.
+Технический владелец может предлагать структуру учебного трека, но эти предложения остаются черновиком до утверждения владельцем предметной области.
 
-## Working Rule
+## Рабочее Правило
 
-Every EGE-specific artifact must have one of these statuses:
+Каждый ЕГЭ-специфичный артефакт должен иметь один из статусов:
 
 - `draft_by_technical_owner`
 - `needs_domain_review`
@@ -44,19 +44,17 @@ Every EGE-specific artifact must have one of these statuses:
 - `rejected_by_domain_owner`
 - `official_source`
 
-## What Codex Should Do
+## Что Должен Делать Codex
 
-Codex should:
+Codex должен:
 
-- ask for domain clarification when EGE context is uncertain;
-- mark assumptions explicitly;
-- keep official sources separate from expert notes;
-- keep user/domain-owner decisions in a reviewable file;
-- avoid presenting generated curriculum as authoritative.
+- задавать уточняющие вопросы, если ЕГЭ-контекст неясен;
+- явно помечать предположения;
+- отделять официальные источники от экспертных заметок;
+- хранить решения пользователя/владельца предметной области в проверяемом файле;
+- не выдавать сгенерированный учебный трек за авторитетный источник.
 
-## Domain Review Artifacts
-
-Use:
+## Артефакты Проверки
 
 ```text
 docs/domain-decisions.md
@@ -64,5 +62,4 @@ docs/domain-review-checklist.md
 curriculum/ege-profile-math-80-plus.yaml
 ```
 
-The domain owner should approve or rewrite the curriculum before it is presented as a public study program.
-
+Владелец предметной области должен утвердить или переписать учебный трек перед тем, как он будет представлен как публичная программа подготовки.

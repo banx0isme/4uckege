@@ -1,12 +1,12 @@
-# EGE Profile Math 80+ Codex Coach
+# ЕГЭ Профильная Математика 80+ С Codex
 
-## Quickstart: Clone And Start Onboarding
+## Быстрый Старт: Склонировать И Начать Онбординг
 
-1. Create an empty folder for the learner, for example `EGE2027`.
-2. Open that folder in Codex.
-3. Create a new Codex thread named `EGE | onboarding`.
-4. Paste the prompt below into Codex.
-5. After Codex clones the repository, continue onboarding in the same thread.
+1. Создай пустую папку для ученика, например `EGE2027`.
+2. Открой эту папку в Codex.
+3. Создай новый тред `EGE | onboarding`.
+4. Вставь в Codex промпт ниже.
+5. После клонирования репозитория продолжай онбординг в этом же треде.
 
 ```text
 Ты запускаешь мое рабочее пространство подготовки к ЕГЭ по профильной математике.
@@ -14,7 +14,7 @@
 Сделай следующее:
 
 1. Клонируй репозиторий:
-   <GITHUB_REPO_URL>
+   https://github.com/banx0isme/4uckege.git
 
 2. Перейди в папку склонированного репозитория.
 
@@ -35,7 +35,7 @@
 - пиши по-русски.
 ```
 
-Replace `<GITHUB_REPO_URL>` with the real GitHub repository URL before sending the prompt.
+Ссылку менять не нужно: она уже ведет на этот репозиторий.
 
 Рабочее пространство для подготовки к ЕГЭ по профильной математике с помощью Codex.
 
@@ -190,7 +190,7 @@ Codex не должен выдумывать теорию, критерии и �
 
 1. официальные документы ФИПИ и КИМ;
 2. локальные учебники и материалы;
-3. practice-локаторы и банк задач;
+3. локаторы практики и банк задач;
 4. журнал ученика и накопленная история ошибок.
 
 Локаторы не являются теорией. Они только показывают, где находится нужное место в учебнике, PDF или банке задач.

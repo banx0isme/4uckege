@@ -1,31 +1,24 @@
-# Plan Adjustments
+# Изменения Плана
 
-This file explains why the study plan changed.
+Этот файл объясняет, почему учебный план изменился.
 
-## Adjustment Template
+## Шаблон Изменения
 
-```md
 ## YYYY-MM-DD
 
-Previous plan:
+Предыдущий план:
 
-Trigger:
-- diagnostic result / repeated mistake / checkpoint failed / checkpoint passed / schedule change / domain owner decision
+Триггер:
+- результат диагностики / повторяющаяся ошибка / провал чекпоинта / чекпоинт пройден / изменение расписания / решение владельца предметной области
 
-Evidence:
-- 
+Доказательство:
 
-Change:
-- 
+Изменение:
 
-Expected effect:
-- 
+Ожидаемый эффект:
 
-Review date:
-- 
-```
+Дата пересмотра:
 
-## Adjustments
+## Изменения
 
-No adjustments yet.
-
+Пока изменений нет.

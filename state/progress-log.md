@@ -1,36 +1,26 @@
-# Progress Log
+# Журнал Прогресса
 
-This file records what was covered and checked.
+Этот файл фиксирует, что было пройдено и проверено.
 
-## Progress Entries
+## Записи Прогресса
 
-| Date | Topic | Activity | Source | Tasks | Result | Next action |
+| Дата | Тема | Активность | Источник | Задачи | Результат | Следующее действие |
 |---|---|---|---|---|---|---|
 
-## Weekly Review Template
+## Шаблон Недельного Обзора
 
-```md
-## Week Of YYYY-MM-DD
+## Неделя От YYYY-MM-DD
 
-Studied:
-- 
+Изучено:
 
-Practiced:
-- 
+Отработано:
 
-Passed checkpoints:
-- 
+Пройденные чекпоинты:
 
-Open weak spots:
-- 
+Открытые слабые места:
 
-Repeated mistakes:
-- 
+Повторяющиеся ошибки:
 
-Plan changes:
-- 
+Изменения плана:
 
-Next week priority:
-- 
-```
-
+Приоритет следующей недели:

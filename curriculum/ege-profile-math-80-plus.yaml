@@ -6,19 +6,19 @@ target_score: "80+"
 status: draft
 domain_review_status: needs_domain_review
 domain_owner_required: true
-technical_note: "This is a technical scaffold, not an approved EGE methodics program."
+technical_note: "Это технический каркас, а не утвержденная методическая программа по ЕГЭ."
 
 principles:
   - "Сначала диагностика, затем программа."
   - "Официальные правила экзамена важнее любых методичек."
   - "Ученик с нуля не должен получать сложные задачи без мостика."
-  - "Каждая ошибка попадает в error log."
-  - "Каждое занятие попадает в student journal."
+  - "Каждая ошибка попадает в журнал ошибок."
+  - "Каждое занятие попадает в журнал занятий."
   - "Каждое изменение плана фиксируется с причиной."
-  - "Каждую неделю нужен mixed review."
+  - "Каждую неделю нужно смешанное повторение."
   - "Каждая тема заканчивается мини-контролем."
   - "Джентльменский набор сначала доводится до автоматизма."
-  - "Любое ЕГЭ-специфичное решение требует проверки domain owner."
+  - "Любое ЕГЭ-специфичное решение требует проверки владельцем предметной области."
 
 priority_track:
   source: "docs/gentleman-set-track.md"
@@ -37,14 +37,14 @@ priority_track:
 
 source_requirements:
   required_before_final_plan:
-    - "FIPI demo variant, profile math, current exam year"
-    - "FIPI specification, profile math, current exam year"
-    - "FIPI codifier, math, current exam year"
-    - "FIPI official self-preparation recommendations"
+    - "Демоверсия ФИПИ по профильной математике текущего года"
+    - "Спецификация ФИПИ по профильной математике текущего года"
+    - "Кодификатор ФИПИ по математике текущего года"
+    - "Официальные рекомендации ФИПИ по самостоятельной подготовке"
   optional:
-    - "FIPI open bank exports or task links"
-    - "User-provided methodics"
-    - "User-provided textbooks or legal excerpts"
+    - "Выгрузки открытого банка ФИПИ или ссылки на задачи"
+    - "Методики пользователя"
+    - "Учебники или фрагменты, предоставленные пользователем"
 
 phases:
   - id: phase_0_onboarding

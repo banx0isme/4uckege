@@ -1,40 +1,33 @@
-# Domain Review Checklist
+# Чеклист Предметной Проверки
 
-Use this checklist before publishing the first public version.
+Использовать этот чеклист перед публичным выпуском учебного трека.
 
-## Curriculum
+## Источники
 
-- [ ] Track name matches real target.
-- [ ] Topic order is approved by domain owner.
-- [ ] "From zero" assumptions are explicit.
-- [ ] Mandatory task lines are explicit.
-- [ ] Stretch task lines are explicit.
-- [ ] Skippable/delayed lines are explicit.
-- [ ] Geometry strategy is approved.
-- [ ] Part 2 strategy is approved.
+- [ ] Официальные документы ФИПИ текущего года добавлены.
+- [ ] Спецификация и кодификатор проверены.
+- [ ] Демоверсия проверена.
+- [ ] Банк задач и локаторы практики согласованы.
+- [ ] Учебники утверждены владельцем предметной области.
 
-## Sources
+## Трек
 
-- [ ] Demo variant is linked or included as local user material.
-- [ ] Specification is linked or included as local user material.
-- [ ] Codifier is linked or included as local user material.
-- [ ] Criteria/checking rules are linked or included.
-- [ ] FIPI navigator links are reviewed.
-- [ ] Unofficial sources are clearly marked.
-- [ ] Copyright-sensitive files are not committed.
+- [ ] Определено, что входит в "джентльменский набор".
+- [ ] Порядок тем утвержден.
+- [ ] Порог автоматизма утвержден.
+- [ ] Понятно, когда переходить к части 2.
+- [ ] Понятно, какие линии можно отложить.
 
-## Onboarding
+## Диагностика
 
-- [ ] Questions are enough to place a student.
-- [ ] Questions are not too long for a beginner.
-- [ ] Diagnostic session is approved.
-- [ ] Initial progress metrics are approved.
+- [ ] Стартовая диагностика соответствует цели 80+.
+- [ ] Выбранные задачи не слишком легкие и не слишком тяжелые.
+- [ ] Диагностика проверяет нужные базовые навыки.
+- [ ] Понятно, как по результатам менять план.
 
-## Tutor Behavior
+## Ошибки И Прогресс
 
-- [ ] Tutor does not invent exam claims.
-- [ ] Tutor distinguishes theory, exam rules, and practice.
-- [ ] Tutor can say "source missing".
-- [ ] Tutor checks solution process, not only final answer.
-- [ ] Tutor updates error log after each checked solution.
-
+- [ ] Категории ошибок понятны.
+- [ ] Правила блоков исправления реалистичны.
+- [ ] Недельный обзор не перегружен.
+- [ ] Критерии перехода между темами проверены.

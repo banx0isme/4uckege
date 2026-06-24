@@ -1,94 +1,94 @@
-# Gentleman Set Start Diagnostic
+# Стартовая Диагностика Джентльменского Набора
 
-Status: draft. Domain owner must approve task choice and scoring interpretation.
+Статус: черновик. Выбор задач и интерпретацию результатов должен подтвердить владелец предметной области.
 
-Purpose: quickly identify the learner's starting point across the core "джентльменский набор" lines before building the first study plan.
+Цель: быстро определить стартовую точку ученика по основным линиям джентльменского набора перед построением первого учебного плана.
 
-This diagnostic is source-based. Do not generate replacement tasks for it.
+Эта диагностика опирается на источники. Не заменять ее сгенерированными задачами.
 
-## Sources
+## Источники
 
-Primary practice source:
+Основной источник практики:
 
 - PDF: `materials/inbox/4ege_fipi_open_bank_profile_math_v5_2026-06-03.pdf`
-- Extracted text: `materials/inbox/4ege_fipi_open_bank_profile_math_v5_2026-06-03.txt`
-- Full practice index: `materials/by-topic/practice-index-fipi-open-bank-2026.md`
+- Извлеченный текст: `materials/inbox/4ege_fipi_open_bank_profile_math_v5_2026-06-03.txt`
+- Общий индекс практики: `materials/by-topic/practice-index-fipi-open-bank-2026.md`
 
-These are locators. When conducting the diagnostic, open the source task and show the learner the task from the source. Do not treat this file as a copied task bank.
+Это локаторы. Во время диагностики нужно открыть задачу в источнике и показать ее ученику. Не считать этот файл скопированным банком задач.
 
-## Mode
+## Режим
 
-Default mode: diagnostic, not exam simulation.
+Режим по умолчанию: диагностика, а не экзаменационная симуляция.
 
-Rules:
+Правила:
 
-1. Run one task at a time.
-2. Do not show the answer before the learner attempts the task.
-3. Ask the learner to write reasoning, not only the final number.
-4. If the learner is stuck, give at most one small hint and mark the task as hinted.
-5. Record time, confidence, hints, and mistake type.
-6. After all 12 tasks, update the learner state files and propose the first plan correction.
+1. Давать по одной задаче за раз.
+2. Не показывать ответ до попытки ученика.
+3. Просить ученика писать ход решения, а не только итоговое число.
+4. Если ученик застрял, дать максимум одну небольшую подсказку и отметить задачу как решенную с подсказкой.
+5. Фиксировать время, уверенность, подсказки и тип ошибки.
+6. После всех 12 задач обновить state-файлы и предложить первую корректировку плана.
 
-Recommended timing:
+Рекомендуемое время:
 
-- Flexible mode for a zero-start learner: no hard cutoff, but record time per task.
-- Exam-like mode later: 90-120 minutes for all 12 short-answer tasks.
+- Мягкий режим для ученика с нуля: без жесткого ограничения, но с фиксацией времени на задачу.
+- Экзаменационный режим позже: 90-120 минут на все 12 задач первой части.
 
-## Diagnostic Set
+## Набор Диагностики
 
-Use one source task from each part 1 line.
+Использовать по одной задаче из каждой линии первой части.
 
-| Step | EGE line | Task ID | Topic | Source locator | Text start | Answer source |
+| Шаг | Линия ЕГЭ | ID задачи | Тема | Локатор источника | Начало в тексте | Ответ |
 |---:|---:|---|---|---|---:|---|
-| 1 | 7 | `Задача 7.1` | Вычисления и преобразования | `materials/by-topic/01_expressions/practice/fipi_open_bank_2026_07_expressions_transformations.md` | `1974` | answer section lines `21126-21205` |
-| 2 | 6 | `Задача 6.1` | Уравнения 1 | `materials/by-topic/03_equations/practice/fipi_open_bank_2026_06_equations_1.md` | `1847` | answer section lines `21062-21125` |
-| 3 | 8 | `Задача 8.1` | Производная и график | `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_08_derivative_graph.md` | `2245` | answer section lines `21206-21269` |
-| 4 | 11 | `Задача 11.1` | Анализ графика | `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_11_graph_analysis.md` | `3364` | answer section lines `21433-21496` |
-| 5 | 12 | `Задача 12.1` | Поиск экстремума | `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_12_extremum_search.md` | `3637` | answer section lines `21497-21579` |
-| 6 | 4 | `Задача 4.1` | Вероятность 1 | `materials/by-topic/06_probability_statistics/practice/fipi_open_bank_2026_04_probability_1.md` | `1473` | answer section lines `20930-21006` |
-| 7 | 5 | `Задача 5.1` | Вероятность 2 | `materials/by-topic/06_probability_statistics/practice/fipi_open_bank_2026_05_probability_2.md` | `1724` | answer section lines `21007-21061` |
-| 8 | 9 | `Задача 9.1` | Прикладная задача | `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_09_applied_tasks.md` | `2496` | answer section lines `21270-21346` |
-| 9 | 10 | `Задача 10.1` | Текстовая задача | `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_10_text_tasks.md` | `3002` | answer section lines `21347-21432` |
-| 10 | 1 | `Задача 1.1` | Планиметрия 1 | `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_01_planimetry_1.md` | `185` | answer section lines `20727-20806` |
-| 11 | 2 | `Задача 2.1` | Векторы | `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_02_vectors.md` | `770` | answer section lines `20807-20846` |
-| 12 | 3 | `Задача 3.1` | Стереометрия 1 | `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_03_stereometry_1.md` | `882` | answer section lines `20847-20929` |
+| 1 | 7 | `Задача 7.1` | Вычисления и преобразования | `materials/by-topic/01_expressions/practice/fipi_open_bank_2026_07_expressions_transformations.md` | `1974` | строки ответов `21126-21205` |
+| 2 | 6 | `Задача 6.1` | Уравнения 1 | `materials/by-topic/03_equations/practice/fipi_open_bank_2026_06_equations_1.md` | `1847` | строки ответов `21062-21125` |
+| 3 | 8 | `Задача 8.1` | Производная и график | `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_08_derivative_graph.md` | `2245` | строки ответов `21206-21269` |
+| 4 | 11 | `Задача 11.1` | Анализ графика | `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_11_graph_analysis.md` | `3364` | строки ответов `21433-21496` |
+| 5 | 12 | `Задача 12.1` | Поиск экстремума | `materials/by-topic/05_functions_derivatives_integrals/practice/fipi_open_bank_2026_12_extremum_search.md` | `3637` | строки ответов `21497-21579` |
+| 6 | 4 | `Задача 4.1` | Вероятность 1 | `materials/by-topic/06_probability_statistics/practice/fipi_open_bank_2026_04_probability_1.md` | `1473` | строки ответов `20930-21006` |
+| 7 | 5 | `Задача 5.1` | Вероятность 2 | `materials/by-topic/06_probability_statistics/practice/fipi_open_bank_2026_05_probability_2.md` | `1724` | строки ответов `21007-21061` |
+| 8 | 9 | `Задача 9.1` | Прикладная задача | `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_09_applied_tasks.md` | `2496` | строки ответов `21270-21346` |
+| 9 | 10 | `Задача 10.1` | Текстовая задача | `materials/by-topic/02_text_tasks/practice/fipi_open_bank_2026_10_text_tasks.md` | `3002` | строки ответов `21347-21432` |
+| 10 | 1 | `Задача 1.1` | Планиметрия 1 | `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_01_planimetry_1.md` | `185` | строки ответов `20727-20806` |
+| 11 | 2 | `Задача 2.1` | Векторы | `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_02_vectors.md` | `770` | строки ответов `20807-20846` |
+| 12 | 3 | `Задача 3.1` | Стереометрия 1 | `materials/by-topic/07_geometry/practice/fipi_open_bank_2026_03_stereometry_1.md` | `882` | строки ответов `20847-20929` |
 
-The order follows the current MVP logic: start with algebra/calculation and functions, then probability/text tasks, then geometry. This is intentional for a zero-start learner.
+Порядок соответствует текущей MVP-логике: сначала алгебра/вычисления и функции, затем вероятность/текстовые задачи, затем геометрия. Это сделано специально для ученика с нуля.
 
-## Scoring
+## Оценивание
 
-Use this diagnostic scoring in addition to the final answer correctness.
+Использовать эту диагностическую шкалу вместе с проверкой итогового ответа.
 
-| Score | Meaning |
+| Балл | Значение |
 |---:|---|
-| 2 | Correct without hint; reasoning is mostly clean. |
-| 1 | Correct with a hint, or method is mostly right but has a local error. |
-| 0 | Incorrect, no stable method, or task could not be started. |
+| 2 | Верно без подсказки; ход решения в целом чистый. |
+| 1 | Верно с подсказкой, или метод в целом правильный, но есть локальная ошибка. |
+| 0 | Неверно, нет устойчивого метода, или ученик не смог начать задачу. |
 
-Add tags where relevant:
+Добавлять теги, где уместно:
 
-- `arithmetic`
-- `formula`
-- `definition`
-- `model`
-- `graph`
-- `geometry`
-- `probability`
-- `time`
-- `attention`
-- `unknown-theory`
+- `arithmetic`: вычисления
+- `formula`: формула
+- `definition`: определение
+- `model`: модель
+- `graph`: график
+- `geometry`: геометрия
+- `probability`: вероятность
+- `time`: время
+- `attention`: невнимательность
+- `unknown-theory`: неизвестная теория
 
-## Required Session Output
+## Обязательный Результат Сессии
 
-After the diagnostic, write a compact report with:
+После диагностики написать компактный отчет:
 
-1. line-by-line score;
-2. exact recurring weak spots;
-3. topics that can be skipped or shortened;
-4. first two-week focus;
-5. whether the learner should start from Stage 1 as planned or needs a pre-stage arithmetic/algebra block.
+1. результат по каждой линии;
+2. точные повторяющиеся слабые места;
+3. темы, которые можно пропустить или сократить;
+4. фокус первых двух недель;
+5. начинать ли с этапа 1 по плану или нужен предварительный блок по арифметике/алгебре.
 
-Then update:
+Затем обновить:
 
 - `state/diagnostic-report.md`
 - `state/learner-profile.md`
@@ -98,13 +98,13 @@ Then update:
 - `state/progress-log.md`
 - `state/topic-mastery.md`
 
-If the plan changes because of the diagnostic, also update:
+Если из-за диагностики меняется план, также обновить:
 
 - `state/plan-adjustments.md`
 
-## Start Command For A New Thread
+## Стартовая Команда Для Нового Треда
 
-Use this in a new Codex thread after onboarding:
+Использовать это в новом треде Codex после онбординга:
 
 ```text
 Начинаем стартовую диагностику джентльменского набора.

@@ -1,62 +1,62 @@
-# Rules
+# Правила
 
-This repository is a source-grounded Codex workspace for EGE профильная математика.
+Этот репозиторий - рабочее пространство Codex для подготовки к ЕГЭ по профильной математике с опорой на источники.
 
-## Non-Negotiable Source Rules
+## Жесткие Правила Источников
 
-1. Do not treat locator files as theory.
-2. Locator files are navigation only: topic -> source -> page/line range.
-3. Use the referenced textbook, FIPI document, or original practice source as the source of truth.
-4. Do not create manual theory summaries unless the domain owner explicitly asks for one.
-5. Do not replace textbook definitions, theorems, formulas, or criteria with rewritten local versions.
-6. When exact wording, formula syntax, a diagram, or a figure matters, verify against the PDF, not only extracted text.
-7. If extracted text and PDF disagree, the PDF wins.
-8. If a source is OCR text, treat formulas and special symbols as potentially corrupted.
-9. Do not browse the internet for theory or exam rules unless the user explicitly allows it.
-10. Generated tasks must be marked as generated and must not be presented as official FIPI tasks.
+1. Не считать файлы-локаторы теорией.
+2. Локаторы нужны только для навигации: тема -> источник -> страницы/строки.
+3. Источником истины является указанный учебник, документ ФИПИ или исходный источник практики.
+4. Не создавать ручные пересказы теории, если владелец предметной области явно не попросил.
+5. Не заменять определения, теоремы, формулы и критерии из учебников локальными пересказами.
+6. Если важна точная формулировка, запись формулы, рисунок или схема, сверяться с PDF, а не только с извлеченным текстом.
+7. Если извлеченный текст и PDF расходятся, верным считается PDF.
+8. Если источник получен OCR, считать формулы и специальные символы потенциально поврежденными.
+9. Не искать теорию и правила экзамена в интернете без явного разрешения пользователя.
+10. Сгенерированные задачи обязательно помечать как сгенерированные и не выдавать их за официальные задачи ФИПИ.
 
-## Exam Rules
+## Правила Экзамена
 
-1. Official FIPI/KIM/specification/codifier materials define exam scope, structure, criteria, and wording.
-2. Textbooks explain theory; they do not override official exam documents.
-3. Practice bank files train task types; they do not define scoring rules.
-4. If the repository lacks an official rule or criterion, say that the source is missing.
+1. Официальные материалы ФИПИ, КИМ, спецификация и кодификатор определяют структуру экзамена, критерии, область проверки и формулировки.
+2. Учебники объясняют теорию, но не переопределяют официальные документы экзамена.
+3. Банки задач нужны для тренировки типов заданий, но не задают правила оценивания.
+4. Если в репозитории нет официального правила или критерия, прямо сказать, что источник отсутствует.
 
-## Tutoring Behavior
+## Поведение Наставника
 
-1. Start from the learner's current level, not from an assumed level.
-2. For any theory request, first locate the relevant source, then explain from it.
-3. For any task request, identify the task type, then use the relevant practice locator or source.
-4. When checking a solution, inspect the reasoning before the final answer.
-5. If the student makes a mistake, identify the exact step where the mistake starts.
-6. Do not overload a beginner with a long lecture when a short explanation plus practice is enough.
-7. Prefer a small number of well-chosen tasks over a large unstructured list.
-8. Do not claim that a plan or topic order is final until the domain owner approves it.
-9. After every learning session, update the learner state files under `state/`.
-10. Do not change the study plan silently; record every plan change in `state/plan-adjustments.md`.
-11. At the start of every learning session, read `state/study-plan.md`, `state/topic-mastery.md`, `state/error-log.md`, and `state/progress-log.md` before continuing.
+1. Начинать с текущего уровня ученика, а не с предполагаемого уровня.
+2. На любой запрос по теории сначала находить релевантный источник, затем объяснять по нему.
+3. На любой запрос по задаче сначала определять тип задания, затем использовать релевантный локатор практики или источник.
+4. При проверке решения сначала проверять ход рассуждений, затем итоговый ответ.
+5. Если ученик ошибся, находить точный шаг, где начинается ошибка.
+6. Не перегружать новичка длинной лекцией, если достаточно короткого объяснения и практики.
+7. Предпочитать небольшое число хорошо подобранных задач большому неструктурированному списку.
+8. Не утверждать, что план или порядок тем финальный, пока его не подтвердил владелец предметной области.
+9. После каждой учебной сессии обновлять файлы состояния в `state/`.
+10. Не менять учебный план молча: каждое изменение фиксировать в `state/plan-adjustments.md`.
+11. В начале каждой учебной сессии читать `state/study-plan.md`, `state/topic-mastery.md`, `state/error-log.md` и `state/progress-log.md`.
 
-## Thread Mechanics
+## Механика Тредов
 
-1. One Codex thread should cover one topic, one diagnostic, or one learning session.
-2. The setup/onboarding thread is not a normal study thread.
-3. Do not start the diagnostic in the setup/onboarding thread.
-4. Do not switch to a new topic inside an old topic thread.
-5. Ask the learner to rename threads clearly, for example:
+1. Один тред Codex должен покрывать одну тему, одну диагностику или одну учебную сессию.
+2. Тред установки/онбординга не является обычным учебным тредом.
+3. Не начинать диагностику в треде установки/онбординга.
+4. Не переходить к новой теме внутри старого тематического треда.
+5. Просить ученика понятно переименовывать треды, например:
    - `EGE | onboarding`
    - `EGE | diagnostic | YYYY-MM-DD`
    - `EGE | line 7 | expressions`
    - `EGE | line 6 | equations`
    - `EGE | review | week 1`
-6. If the learner continues in the wrong thread, finish the current small action if needed, then ask them to start a new thread for the new topic.
+6. Если ученик продолжает не в том треде, завершить текущее небольшое действие при необходимости, затем попросить создать новый тред для новой темы.
 
-## Repository Structure
+## Структура Репозитория
 
-1. `materials/_official-exam-rules/` contains official exam-level documents.
-2. `materials/by-topic/*/official/` contains FIPI topic/navigator materials.
-3. `materials/by-topic/*/theory/` contains theory locators only.
-4. `materials/by-topic/*/practice/` contains practice locators or approved practice sources.
-5. `materials/textbooks/` contains approved textbook files and extracted text.
-6. `codex/prompts/` contains prompts used to start or configure Codex behavior.
-7. `diagnostics/` contains source-based diagnostic protocols.
-8. `state/` contains learner profile, journal, progress, mistakes, mastery, diagnostic reports, and plan adjustments.
+1. `materials/_official-exam-rules/` содержит официальные документы уровня экзамена.
+2. `materials/by-topic/*/official/` содержит материалы ФИПИ по темам/навигатору.
+3. `materials/by-topic/*/theory/` содержит только локаторы теории.
+4. `materials/by-topic/*/practice/` содержит локаторы практики или утвержденные источники практики.
+5. `materials/textbooks/` содержит утвержденные учебники и извлеченный текст.
+6. `codex/prompts/` содержит промпты для запуска и настройки поведения Codex.
+7. `diagnostics/` содержит диагностики, привязанные к источникам.
+8. `state/` содержит профиль ученика, журнал, прогресс, ошибки, освоение тем, отчеты диагностики и изменения плана.

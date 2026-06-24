@@ -1,6 +1,6 @@
-# First Message For Codex
+# Первое Сообщение Для Codex
 
-Copy the prompt below into a fresh Codex thread when starting this workspace for a new learner.
+Скопируй промпт ниже в новый тред Codex, когда запускаешь рабочее пространство для нового ученика.
 
 ```text
 Ты запускаешь рабочее пространство подготовки к ЕГЭ по профильной математике на 80+.
@@ -34,4 +34,3 @@ Copy the prompt below into a fresh Codex thread when starting this workspace for
 
 Пиши по-русски.
 ```
-

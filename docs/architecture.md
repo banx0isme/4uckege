@@ -1,80 +1,80 @@
-# Architecture
+# Архитектура
 
-This project is a Codex-native study workspace, not a custom app.
+Этот проект - рабочее пространство для Codex, а не отдельное приложение.
 
-## Core Idea
+## Главная Идея
 
-Instead of building a Telegram bot, backend, database, and UI, we use Codex itself as the runtime:
+Вместо Telegram-бота, backend, базы данных и UI мы используем сам Codex как среду выполнения:
 
 ```text
-Repository
-  -> Codex bootstrap prompt
-  -> onboarding
-  -> source registry
-  -> curriculum
-  -> learner profile
-  -> study sessions
-  -> progress and error logs
+Репозиторий
+  -> стартовый промпт Codex
+  -> онбординг
+  -> реестр источников
+  -> учебный трек
+  -> профиль ученика
+  -> учебные сессии
+  -> журналы прогресса и ошибок
 ```
 
-## Components
+## Компоненты
 
-### 1. Bootstrap Prompt
+### 1. Стартовый Промпт
 
-`codex/prompts/START_HERE.md` tells Codex how to initialize the workspace.
+`codex/prompts/START_HERE.md` объясняет Codex, как инициализировать рабочее пространство.
 
-### 2. Source Registry
+### 2. Реестр Источников
 
-`materials/sources/` stores trusted source metadata. The source registry should prefer links and metadata over bundled copyrighted PDFs.
+`materials/sources/` хранит метаданные доверенных источников. Реестр должен предпочитать ссылки и метаданные, а не дублирование материалов без необходимости.
 
-### 3. User Materials
+### 3. Материалы Пользователя
 
-`materials/user-materials/` is ignored by policy unless the user explicitly adds files. This folder may contain textbooks, notes, scans, teacher methodics, or local PDFs.
+`materials/user-materials/` предназначена для дополнительных файлов ученика: учебников, заметок, сканов, методичек преподавателя или локальных PDF.
 
-### 4. Curriculum
+### 4. Учебный Трек
 
-`curriculum/` stores track definitions. The first track is `ege-profile-math-80-plus`.
+`curriculum/` хранит определения треков. Первый трек - `ege-profile-math-80-plus`.
 
-### 5. Onboarding
+### 5. Онбординг
 
-`onboarding/student-onboarding.md` defines the initial question flow. The tutor must complete it before starting the program.
+`onboarding/student-onboarding.md` задает начальный сценарий вопросов. Наставник обязан пройти его до начала программы.
 
-### 6. Learner State
+### 6. Состояние Ученика
 
-Codex should create local state files during a study run:
+Во время обучения Codex создает и обновляет локальные state-файлы:
 
 ```text
 state/learner-profile.md
 state/study-plan.md
 state/progress-log.md
 state/error-log.md
-state/session-notes/
+state/student-journal.md
+state/topic-mastery.md
 ```
 
-These files are learner-specific and should not be committed by default.
+Эти файлы описывают конкретного ученика и меняются по ходу обучения.
 
-## Retrieval Strategy
+## Стратегия Поиска
 
-Use a simple layered retrieval policy:
+Использовать простую слоистую политику:
 
-1. Official exam rules and criteria.
-2. Official FIPI learning guidance.
-3. User-provided materials.
-4. User progress and error log.
-5. External materials only if explicitly allowed.
+1. Официальные правила и критерии экзамена.
+2. Официальные материалы ФИПИ для подготовки.
+3. Локальные учебники и материалы.
+4. Прогресс ученика и журнал ошибок.
+5. Внешние материалы только при явном разрешении.
 
-For the first open-source version, full vector RAG is optional. Codex can search local files directly. A later version can add embeddings and a local vector index.
+Для первой версии полноценный векторный RAG необязателен. Codex может искать по локальным файлам напрямую. Позже можно добавить embeddings и локальный векторный индекс.
 
-## Why This Pivot Works
+## Почему Такой Пивот Работает
 
-The hard part is not the chat interface. The hard part is:
+Сложная часть - не чат-интерфейс. Сложная часть:
 
-- source discipline;
-- onboarding;
-- reliable curriculum;
-- error analysis;
-- adaptation;
-- repeatable study sessions.
+- дисциплина источников;
+- онбординг;
+- надежный учебный трек;
+- анализ ошибок;
+- адаптация плана;
+- повторяемые учебные сессии.
 
-This repository focuses on those parts first.
-
+Этот репозиторий сначала закрывает именно эти части.

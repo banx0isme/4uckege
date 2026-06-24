@@ -1,32 +1,31 @@
-# Error Log
+# Журнал Ошибок
 
-This file tracks recurring mistakes and weak spots.
+Этот файл отслеживает повторяющиеся ошибки и слабые места.
 
-## Error Categories
+## Категории Ошибок
 
-- calculation
-- algebraic transformation
-- formula misuse
-- domain/ODZ
-- graph reading
-- geometry diagram/model
-- probability model
-- text-task model
-- solution structure
-- answer format
-- attention/sloppiness
+- вычисления
+- алгебраические преобразования
+- неверное использование формулы
+- ОДЗ/область определения
+- чтение графика
+- геометрический чертеж/модель
+- вероятностная модель
+- модель текстовой задачи
+- структура решения
+- формат ответа
+- невнимательность
 
-## Active Mistakes
+## Активные Ошибки
 
-| ID | Date found | Topic | Category | Mistake | Source/task | Frequency | Status | Fix |
+| ID | Дата обнаружения | Тема | Категория | Ошибка | Источник/задача | Частота | Статус | Как исправляем |
 |---|---|---|---|---|---|---:|---|---|
 
-## Resolved Mistakes
+## Закрытые Ошибки
 
-| ID | Date resolved | Topic | Mistake | Evidence |
+| ID | Дата закрытия | Тема | Ошибка | Доказательство исправления |
 |---|---|---|---|---|
 
-## Escalation Rule
+## Правило Усиления
 
-If the same mistake appears `3` times, it becomes a repair block in `study-plan.md`.
-
+Если одна и та же ошибка появляется `3` раза, она превращается в блок исправления в `study-plan.md`.

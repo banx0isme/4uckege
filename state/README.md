@@ -1,27 +1,27 @@
-# Student State
+# Состояние Ученика
 
-This folder is the learner journal. It is created and updated during tutoring.
+Эта папка - журнал ученика. Она создается и обновляется во время обучения.
 
-Do not use these files as source theory. They describe the learner, progress, mistakes, and plan state.
+Не использовать эти файлы как источник теории. Они описывают ученика, прогресс, ошибки и текущее состояние плана.
 
-## Files
+## Файлы
 
-- `learner-profile.md`: stable learner context after onboarding.
-- `study-plan.md`: current plan and active phase.
-- `student-journal.md`: chronological lesson journal.
-- `error-log.md`: structured list of recurring mistakes.
-- `progress-log.md`: what was studied, practiced, and checked.
-- `topic-mastery.md`: topic-by-topic mastery snapshot.
-- `diagnostic-report.md`: latest diagnostic result and first plan decision.
-- `plan-adjustments.md`: history of plan changes and why they happened.
+- `learner-profile.md`: устойчивый контекст ученика после онбординга.
+- `study-plan.md`: текущий план и активная фаза.
+- `student-journal.md`: хронологический журнал занятий.
+- `error-log.md`: структурированный список повторяющихся ошибок.
+- `progress-log.md`: что изучено, отработано и проверено.
+- `topic-mastery.md`: снимок освоения тем.
+- `diagnostic-report.md`: последний результат диагностики и первое решение по плану.
+- `plan-adjustments.md`: история изменений плана и причины.
 
-## Update Rule
+## Правило Обновления
 
-After every learning session, update:
+После каждой учебной сессии обновлять:
 
 1. `student-journal.md`
 2. `error-log.md`
 3. `progress-log.md`
 4. `topic-mastery.md`
-5. `diagnostic-report.md` if a diagnostic was completed
-6. `study-plan.md` if the next step changed
+5. `diagnostic-report.md`, если завершена диагностика
+6. `study-plan.md`, если изменился следующий шаг

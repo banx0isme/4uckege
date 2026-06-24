@@ -1,54 +1,44 @@
-# Student Journal
+# Журнал Занятий
 
-This is the chronological journal of learning sessions.
+Это хронологический журнал учебных сессий.
 
-## How To Update
+## Как Обновлять
 
-Add one entry after every session.
+Добавлять одну запись после каждой сессии.
 
-## Entry Template
+## Шаблон Записи
 
-```md
-## YYYY-MM-DD - Session N
+## YYYY-MM-DD - Сессия N
 
-Topic:
-Plan phase:
-Session type: onboarding / diagnostic / theory / practice / review / correction / checkpoint
+Тема:
 
-Goal:
+Фаза плана:
 
-Sources used:
-- 
+Тип сессии: онбординг / диагностика / теория / практика / повторение / коррекция / чекпоинт
 
-Tasks used:
-- 
+Цель:
 
-What happened:
-- 
+Использованные источники:
 
-What the learner understood:
-- 
+Использованные задачи:
 
-Weak spots found:
-- 
+Что произошло:
 
-Mistakes to log:
-- 
+Что ученик понял:
 
-Mastery changes:
-- 
+Найденные слабые места:
 
-Plan decision:
-- continue current topic / add repair block / move next / repeat checkpoint
+Ошибки для журнала:
 
-Homework:
-- 
+Изменения освоения:
 
-Next session:
-- 
-```
+Решение по плану:
+- продолжить текущую тему / добавить блок исправления / перейти дальше / повторить чекпоинт
 
-## Entries
+Домашнее задание:
 
-No sessions yet.
+Следующая сессия:
 
+## Записи
+
+Пока занятий нет.

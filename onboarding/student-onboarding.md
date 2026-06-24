@@ -1,62 +1,62 @@
-# Student Onboarding
+# Онбординг Ученика
 
-The tutor must complete this onboarding before starting the study plan.
+Наставник должен провести этот онбординг до начала учебного плана.
 
-Use the setup/onboarding thread only for this flow. Do not start the diagnostic in the same thread.
+Тред установки/онбординга используется только для этого сценария. Диагностику в этом же треде не начинать.
 
-## Phase 1: Exam Context
+## Фаза 1: Контекст Экзамена
 
-Ask:
+Спросить:
 
-1. In which year will you take the exam?
-2. Are you taking profile mathematics only, or base + profile?
-3. What score do you need: minimum acceptable, target, dream score?
-4. What university/program direction are you aiming for?
-5. How many months/weeks remain until the exam?
+1. В каком году ты сдаешь экзамен?
+2. Ты сдаешь только профильную математику или базу + профиль?
+3. Какие баллы тебе нужны: минимально приемлемый, целевой, идеальный?
+4. На какое направление/вуз ты ориентируешься?
+5. Сколько месяцев/недель осталось до экзамена?
 
-## Phase 2: Current Level
+## Фаза 2: Текущий Уровень
 
-Ask:
+Спросить:
 
-1. When did you last study mathematics systematically?
-2. Which topics feel completely unfamiliar?
-3. Which topics are somewhat familiar?
-4. Have you solved any EGE profile variants before?
-5. What was your approximate result, if any?
+1. Когда ты последний раз системно занимался математикой?
+2. Какие темы кажутся полностью незнакомыми?
+3. Какие темы хотя бы немного знакомы?
+4. Решал ли ты раньше варианты ЕГЭ по профильной математике?
+5. Если решал, какой был примерный результат?
 
-## Phase 3: Time And Constraints
+## Фаза 3: Время И Ограничения
 
-Ask:
+Спросить:
 
-1. How many days per week can you study?
-2. How many minutes per session?
-3. Are weekends available?
-4. Do you need a hard track or a sustainable track?
-5. What usually breaks your study routine?
+1. Сколько дней в неделю ты можешь заниматься?
+2. Сколько минут может длиться одно занятие?
+3. Доступны ли выходные?
+4. Нужен жесткий трек или устойчивый трек без перегруза?
+5. Что обычно ломает твой учебный режим?
 
-## Phase 4: Materials
+## Фаза 4: Материалы
 
-Ask:
+Спросить:
 
-1. Do you have teacher materials or methodics?
-2. Do you have textbooks or scanned pages?
-3. Do you want to use only official sources at first?
-4. May the tutor suggest external free resources?
-5. Should the tutor create tasks itself when no source task is available?
+1. Есть ли у тебя материалы от преподавателя или методички?
+2. Есть ли учебники, сканы или конспекты?
+3. Хочешь ли ты сначала использовать только официальные источники?
+4. Можно ли наставнику предлагать внешние бесплатные ресурсы?
+5. Можно ли наставнику генерировать задачи, если в источниках нет подходящей задачи?
 
-## Phase 5: Study Style
+## Фаза 5: Стиль Обучения
 
-Ask:
+Спросить:
 
-1. Do you prefer short explanations or detailed explanations?
-2. Should hints be given immediately or only after a failed attempt?
-3. Do you want strict grading?
-4. Should the tutor give daily homework?
-5. Should the tutor remind you to revise old mistakes?
+1. Тебе удобнее короткие объяснения или подробные?
+2. Подсказки давать сразу или только после неудачной попытки?
+3. Нужна строгая проверка?
+4. Давать ли домашние задания?
+5. Напоминать ли о повторении старых ошибок?
 
-## Required Output After Onboarding
+## Обязательный Результат После Онбординга
 
-Codex must create:
+Codex должен создать или обновить:
 
 ```text
 state/learner-profile.md
@@ -69,6 +69,6 @@ state/diagnostic-report.md
 state/plan-adjustments.md
 ```
 
-The first lesson must be diagnostic, not theoretical.
+Первое занятие должно быть диагностическим, а не теоретическим.
 
-After onboarding, ask the learner to create a new thread named `EGE | diagnostic | YYYY-MM-DD` and paste the start command from `diagnostics/gentleman-set-diagnostic.md`.
+После онбординга попросить ученика создать новый тред `EGE | diagnostic | YYYY-MM-DD` и вставить стартовую команду из `diagnostics/gentleman-set-diagnostic.md`.
