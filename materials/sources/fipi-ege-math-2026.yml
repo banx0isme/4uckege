@@ -1,0 +1,63 @@
+exam: EGE
+subject: mathematics
+level: profile
+year: 2026
+source_owner: FIPI
+
+official_pages:
+  demoversions_specs_codifiers: "https://fipi.ru/ege/demoversii-specifikacii-kodifikatory"
+  navigator: "https://fipi.ru/navigator-podgotovki/navigator-ege"
+  open_bank: "https://ege.fipi.ru/bank/"
+
+downloaded_or_linked_sources:
+  - id: fipi_changes_kim_ege_2026
+    title: "Изменения в КИМ ЕГЭ 2026 года"
+    priority: P0
+    url: "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/Izmeneniya_KIM_EGE_2026.pdf"
+
+  - id: fipi_mr_matematika_ege_2026
+    title: "Методические рекомендации обучающимся по организации самостоятельной подготовки к ЕГЭ 2026 года. Математика"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_matematika_ege_2026.pdf"
+
+  - id: fipi_mat_prof_1_expressions_2026
+    title: "Рациональные, иррациональные, показательные, логарифмические и тригонометрические выражения"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Mat_prof_1.pdf"
+
+  - id: fipi_mat_prof_2_text_tasks_2026
+    title: "Текстовые задачи"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Mat_prof_2_tekst.pdf"
+
+  - id: fipi_mat_prof_3_equations_2026
+    title: "Уравнения"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Mat_prof_3%20uravnenia.pdf"
+
+  - id: fipi_mat_prof_4_inequalities_2026
+    title: "Неравенства"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Mat_prof_4_neravenstva.pdf"
+
+  - id: fipi_mat_prof_5_functions_2026
+    title: "Функции, производная, первообразная"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Mat_prof_5_funkcii.pdf"
+
+  - id: fipi_mat_prof_6_probability_2026
+    title: "Элементы комбинаторики, статистики и теории вероятностей"
+    priority: P1
+    url: "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Mat_prof_6_veroyatnost.pdf"
+
+missing_required_sources:
+  - id: fipi_demo_profile_math_2026
+    title: "Демонстрационный вариант ЕГЭ 2026 по математике, профильный уровень"
+    priority: P0
+  - id: fipi_spec_profile_math_2026
+    title: "Спецификация ЕГЭ 2026 по математике, профильный уровень"
+    priority: P0
+  - id: fipi_codifier_math_2026
+    title: "Кодификатор ЕГЭ 2026 по математике"
+    priority: P0
+

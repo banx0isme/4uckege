@@ -1,0 +1,156 @@
+id: ege-profile-math-80-plus
+title: "ЕГЭ профильная математика: трек 80+"
+language: ru
+exam_year_default: 2026
+target_score: "80+"
+status: draft
+domain_review_status: needs_domain_review
+domain_owner_required: true
+technical_note: "This is a technical scaffold, not an approved EGE methodics program."
+
+principles:
+  - "Сначала диагностика, затем программа."
+  - "Официальные правила экзамена важнее любых методичек."
+  - "Ученик с нуля не должен получать сложные задачи без мостика."
+  - "Каждая ошибка попадает в error log."
+  - "Каждое занятие попадает в student journal."
+  - "Каждое изменение плана фиксируется с причиной."
+  - "Каждую неделю нужен mixed review."
+  - "Каждая тема заканчивается мини-контролем."
+  - "Джентльменский набор сначала доводится до автоматизма."
+  - "Любое ЕГЭ-специфичное решение требует проверки domain owner."
+
+priority_track:
+  source: "docs/gentleman-set-track.md"
+  automation_core:
+    - "Задания 1-12 части 1"
+  first_extension:
+    - "Задание 13"
+    - "Задание 15"
+    - "Задание 16"
+  geometry_extension:
+    - "Задание 14"
+    - "Задание 17"
+  advanced_optional:
+    - "Задание 18"
+    - "Задание 19"
+
+source_requirements:
+  required_before_final_plan:
+    - "FIPI demo variant, profile math, current exam year"
+    - "FIPI specification, profile math, current exam year"
+    - "FIPI codifier, math, current exam year"
+    - "FIPI official self-preparation recommendations"
+  optional:
+    - "FIPI open bank exports or task links"
+    - "User-provided methodics"
+    - "User-provided textbooks or legal excerpts"
+
+phases:
+  - id: phase_0_onboarding
+    title: "Онбординг и диагностика"
+    goal: "Понять стартовый уровень, ограничения, цель и доступные материалы."
+    outputs:
+      - learner_profile
+      - diagnostic_report
+      - initial_plan
+
+  - id: phase_1_arithmetic_and_algebra_base
+    title: "Джентльменский набор: вычисления, преобразования, уравнения"
+    goal: "Довести линии 6 и 7 до автоматизма и убрать провалы в вычислениях, дробях, степенях, корнях, логарифмах, тригонометрических выражениях."
+    official_topic_refs:
+      - fipi_mat_prof_1_expressions_2026
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Преобразования выражений без системных ошибок"
+      - "Уверенное обращение с дробями, степенями, корнями"
+      - "Понимание базовых логарифмических и тригонометрических свойств"
+
+  - id: phase_2_equations
+    title: "Джентльменский набор: уравнения и подготовка к 13"
+    goal: "Стабилизировать линию 6 и подготовить базу для линии 13."
+    official_topic_refs:
+      - fipi_mat_prof_3_equations_2026
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Выбор метода решения"
+      - "Проверка ОДЗ и корней"
+      - "Оформление решений части 2"
+
+  - id: phase_3_inequalities
+    title: "Добор после автоматизма: неравенства и подготовка к 15"
+    goal: "Освоить основные типы неравенств и метод интервалов после стабилизации части 1."
+    official_topic_refs:
+      - fipi_mat_prof_4_inequalities_2026
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Метод интервалов"
+      - "Логарифмические и показательные неравенства"
+      - "Корректная запись ответа"
+
+  - id: phase_4_functions_and_calculus
+    title: "Джентльменский набор: функции, графики, производная"
+    goal: "Довести линии 8, 11 и 12 до автоматизма."
+    official_topic_refs:
+      - fipi_mat_prof_5_functions_2026
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Чтение графиков"
+      - "Производная и монотонность"
+      - "Экстремумы и наибольшие/наименьшие значения"
+      - "Первообразная и площадь"
+
+  - id: phase_5_text_tasks
+    title: "Джентльменский набор: прикладные и текстовые задачи"
+    goal: "Довести линии 9 и 10 до автоматизма и подготовить базу для линии 16."
+    official_topic_refs:
+      - fipi_mat_prof_2_text_tasks_2026
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Проценты, движение, смеси, работа"
+      - "Экономические задачи"
+      - "Проверка смысла ответа"
+
+  - id: phase_6_probability_statistics
+    title: "Джентльменский набор: вероятность и статистика"
+    goal: "Довести линии 4 и 5 до автоматизма."
+    official_topic_refs:
+      - fipi_mat_prof_6_probability_2026
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Классическая вероятность"
+      - "Вероятность сложных событий"
+      - "Комбинаторные рассуждения"
+
+  - id: phase_7_geometry_minimum
+    title: "Джентльменский набор: геометрия части 1"
+    goal: "Довести линии 1, 2 и 3 до автоматизма; только затем переходить к 14 и 17."
+    official_topic_refs: []
+    status: needs_sources
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Планиметрические факты"
+      - "Стереометрические объемы и углы"
+      - "Оформление доказательных задач"
+
+  - id: phase_8_advanced_part
+    title: "Сложная часть и добор до 80+"
+    goal: "Отработать задания высокого уровня после закрытия базы."
+    official_topic_refs: []
+    status: depends_on_diagnostics
+    domain_review_status: needs_domain_review
+    checkpoints:
+      - "Параметры"
+      - "Сложная геометрия"
+      - "Задачи с развернутым ответом"
+
+session_template:
+  required_blocks:
+    - goal
+    - mini_theory
+    - guided_example
+    - practice_tasks
+    - answer_check
+    - error_analysis
+    - homework
+    - next_revision
