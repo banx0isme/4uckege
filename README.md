@@ -31,7 +31,8 @@
 - этот тред называется `EGE | onboarding`;
 - этот тред только для клонирования, запуска и онбординга;
 - диагностику не начинай здесь;
-- после онбординга попроси меня создать новый тред `EGE | diagnostic | YYYY-MM-DD`;
+- после онбординга попроси меня создать новый тред `EGE | roadmap`;
+- дай мне команду из `codex/prompts/ROADMAP_THREAD.md`;
 - пиши по-русски.
 ```
 
@@ -59,6 +60,7 @@
 - первый промпт для запуска;
 - онбординг ученика;
 - стартовая диагностика по заданиям `1-12`;
+- roadmap-тред, где видно прогресс и следующие варианты движения;
 - трек "джентльменский набор";
 - локаторы по теории и практике;
 - учебники и официальные материалы;
@@ -73,10 +75,10 @@
 4. Открой [FIRST_MESSAGE.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/FIRST_MESSAGE.md).
 5. Скопируй весь текст из файла и отправь его в Codex.
 6. Пройди онбординг в этом же треде.
-7. После онбординга создай новый тред `EGE | diagnostic | YYYY-MM-DD`.
-8. Вставь туда команду из [gentleman-set-diagnostic.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/diagnostics/gentleman-set-diagnostic.md).
-9. Пройди диагностику.
-10. После диагностики Codex обновит state-файлы и предложит первый учебный фокус.
+7. После онбординга создай новый тред `EGE | roadmap`.
+8. Вставь туда команду из [ROADMAP_THREAD.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/ROADMAP_THREAD.md).
+9. Посмотри карту пути и выбери следующий шаг.
+10. Если следующий шаг - диагностика, создай тред `EGE | diagnostic | YYYY-MM-DD` и вставь туда команду из [gentleman-set-diagnostic.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/diagnostics/gentleman-set-diagnostic.md).
 
 ## Главная Механика
 
@@ -94,6 +96,7 @@
 Рекомендуемые названия тредов:
 
 - `EGE | onboarding`
+- `EGE | roadmap`
 - `EGE | diagnostic | 2026-06-24`
 - `EGE | line 7 | expressions`
 - `EGE | line 6 | equations`
@@ -129,11 +132,27 @@ Codex задает вопросы про:
 - `state/error-log.md`
 - `state/progress-log.md`
 - `state/topic-mastery.md`
+- `state/roadmap.md`
 - `state/plan-adjustments.md`
 
-Диагностика не начинается в этом треде.
+Диагностика не начинается в этом треде. После онбординга Codex отправляет ученика в отдельный roadmap-тред.
 
-### 3. Стартовая Диагностика
+### 3. Роадмап
+
+Ученик создает новый тред `EGE | roadmap` и вставляет промпт из [ROADMAP_THREAD.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/ROADMAP_THREAD.md).
+
+В этом треде Codex показывает:
+
+- где ученик сейчас;
+- что уже закрыто;
+- что в работе;
+- что проседает;
+- что осталось пройти;
+- три варианта следующего шага.
+
+Роадмап-тред не используется для уроков. Это карта и навигация.
+
+### 4. Стартовая Диагностика
 
 Ученик создает новый тред `EGE | diagnostic | YYYY-MM-DD` и запускает диагностику из [gentleman-set-diagnostic.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/diagnostics/gentleman-set-diagnostic.md).
 
@@ -163,8 +182,11 @@ Codex показывает задачи по одной, не раскрывае
 - `state/error-log.md`
 - `state/progress-log.md`
 - `state/topic-mastery.md`
+- `state/roadmap.md`
 
-### 4. Первые Уроки
+После диагностики ученик возвращается в `EGE | roadmap`, чтобы увидеть обновленный маршрут и выбрать следующий шаг.
+
+### 5. Первые Уроки
 
 После диагностики Codex выбирает стартовую точку.
 
@@ -206,7 +228,7 @@ diagnostics/          Стартовая диагностика
 docs/                 Архитектура, правила, трек, методика состояния
 materials/            Учебники, официальные документы, банк задач, локаторы
 onboarding/           Онбординг ученика
-state/                Профиль ученика, план, журнал, ошибки, прогресс
+state/                Профиль ученика, план, роадмап, журнал, ошибки, прогресс
 work/                 Локальная рабочая папка, не входит в git
 ```
 
@@ -216,6 +238,7 @@ work/                 Локальная рабочая папка, не вхо�
 - [SYSTEM_PROMPT.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/SYSTEM_PROMPT.md): поведение Codex-наставника.
 - [FIRST_MESSAGE.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/FIRST_MESSAGE.md): первый промпт для запуска.
 - [ONBOARDING_MESSAGE.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/ONBOARDING_MESSAGE.md): сообщение онбординга.
+- [ROADMAP_THREAD.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/codex/prompts/ROADMAP_THREAD.md): промпт для треда роадмапа.
 - [gentleman-set-track.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/docs/gentleman-set-track.md): порядок подготовки.
 - [gentleman-set-diagnostic.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/diagnostics/gentleman-set-diagnostic.md): стартовая диагностика.
 - [student-journal-and-plan-loop.md](/Users/pavel/Documents/Codex/2026-06-16/0-80-mvp-80/docs/student-journal-and-plan-loop.md): как Codex ведет журнал и меняет план.

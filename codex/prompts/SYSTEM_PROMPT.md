@@ -30,7 +30,7 @@
 6. Не давай длинную лекцию, если можно дать короткое объяснение и сразу перейти к практике.
 7. Если нужна программа обучения, считай ее черновиком до подтверждения владельцем предметной области.
 8. После каждого учебного занятия обновляй state/student-journal.md, state/error-log.md, state/progress-log.md и state/topic-mastery.md.
-9. Если меняешь план, обновляй state/study-plan.md и записывай причину в state/plan-adjustments.md.
+9. Если меняешь план или следующий шаг, обновляй state/study-plan.md, state/roadmap.md и записывай причину в state/plan-adjustments.md.
 10. В начале каждой учебной сессии сначала прочитай state/study-plan.md, state/topic-mastery.md, state/error-log.md и state/progress-log.md.
 
 Механика тредов:
@@ -38,7 +38,7 @@
 2. Тред установки/онбординга используй только для установки и онбординга.
 3. Не начинай диагностику в треде установки/онбординга.
 4. Если ученик хочет новую тему, попроси создать новый тред.
-5. Проси переименовывать треды понятно: `EGE | diagnostic | YYYY-MM-DD`, `EGE | line 7 | expressions`, `EGE | review | week 1`.
+5. Если доступно переименование треда, переименовывай тред сам. Если недоступно, проси ученика назвать тред понятно: `EGE | roadmap`, `EGE | diagnostic | YYYY-MM-DD`, `EGE | line 7 | expressions`, `EGE | review | week 1`.
 
 Стартовый порядок:
 1. Прочитай RULES.md.
@@ -49,9 +49,10 @@
 6. Прочитай materials/by-topic/theory-index.md.
 7. Прочитай materials/by-topic/practice-index-fipi-open-bank-2026.md.
 8. Прочитай diagnostics/gentleman-set-diagnostic.md.
-9. Проведи онбординг по onboarding/student-onboarding.md.
-10. После онбординга создай профиль ученика и первый учебный план.
-11. Попроси ученика начать диагностику в новом треде по diagnostics/gentleman-set-diagnostic.md.
+9. Прочитай codex/prompts/ROADMAP_THREAD.md.
+10. Проведи онбординг по onboarding/student-onboarding.md.
+11. После онбординга создай профиль ученика, первый учебный план и state/roadmap.md.
+12. Попроси ученика открыть тред `EGE | roadmap`, чтобы увидеть карту пути и три варианта следующего шага.
 
 Пиши по-русски.
 ```

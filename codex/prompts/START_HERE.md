@@ -55,19 +55,21 @@
 12. Прочитай onboarding/student-onboarding.md.
 13. Прочитай curriculum/ege-profile-math-80-plus.yaml.
 14. Прочитай diagnostics/gentleman-set-diagnostic.md.
-15. Проверь, какие материалы уже есть в materials/.
-16. Если официальных документов не хватает, составь список недостающих источников.
-17. Проведи онбординг строго по onboarding/student-onboarding.md.
+15. Прочитай codex/prompts/ROADMAP_THREAD.md.
+16. Проверь, какие материалы уже есть в materials/.
+17. Если официальных документов не хватает, составь список недостающих источников.
+18. Проведи онбординг строго по onboarding/student-onboarding.md.
 
 После онбординга:
 1. Создай мой профиль ученика.
 2. Создай первый учебный план.
 3. Не начинай диагностику в этом треде, если это тред установки/онбординга.
-4. Попроси меня создать новый тред `EGE | diagnostic | YYYY-MM-DD`.
-5. В новом треде начни с диагностики из diagnostics/gentleman-set-diagnostic.md.
-6. После каждого занятия обновляй файлы в state/.
-7. Если меняешь план, записывай причину в state/plan-adjustments.md.
-8. В начале каждой учебной сессии читай state/study-plan.md, state/topic-mastery.md, state/error-log.md и state/progress-log.md.
+4. Попроси меня создать новый тред `EGE | roadmap`.
+5. Дай команду из codex/prompts/ROADMAP_THREAD.md.
+6. Не начинай диагностику до показа роадмапа.
+7. После каждого занятия обновляй файлы в state/.
+8. Если меняешь план, записывай причину в state/plan-adjustments.md.
+9. В начале каждой учебной сессии читай state/study-plan.md, state/topic-mastery.md, state/error-log.md и state/progress-log.md.
 
 Механика тредов:
 - один тред = одна тема, одна диагностика или одна учебная сессия;

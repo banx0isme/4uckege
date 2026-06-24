@@ -66,9 +66,15 @@ state/error-log.md
 state/progress-log.md
 state/topic-mastery.md
 state/diagnostic-report.md
+state/roadmap.md
 state/plan-adjustments.md
 ```
 
 Первое занятие должно быть диагностическим, а не теоретическим.
 
-После онбординга попросить ученика создать новый тред `EGE | diagnostic | YYYY-MM-DD` и вставить стартовую команду из `diagnostics/gentleman-set-diagnostic.md`.
+После онбординга:
+
+1. Попросить ученика создать новый тред `EGE | roadmap`.
+2. Дать команду из `codex/prompts/ROADMAP_THREAD.md`.
+3. Объяснить, что roadmap-тред показывает прогресс, оставшийся путь и три варианта следующего шага.
+4. Диагностику начинать уже после просмотра роадмапа, в отдельном треде `EGE | diagnostic | YYYY-MM-DD`.
