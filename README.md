@@ -1,5 +1,42 @@
 # EGE Profile Math 80+ Codex Coach
 
+## Quickstart: Clone And Start Onboarding
+
+1. Create an empty folder for the learner, for example `EGE2027`.
+2. Open that folder in Codex.
+3. Create a new Codex thread named `EGE | onboarding`.
+4. Paste the prompt below into Codex.
+5. After Codex clones the repository, continue onboarding in the same thread.
+
+```text
+Ты запускаешь мое рабочее пространство подготовки к ЕГЭ по профильной математике.
+
+Сделай следующее:
+
+1. Клонируй репозиторий:
+   <GITHUB_REPO_URL>
+
+2. Перейди в папку склонированного репозитория.
+
+3. Прочитай:
+   - README.md
+   - RULES.md
+   - codex/prompts/FIRST_MESSAGE.md
+
+4. Затем выполни инструкции из codex/prompts/FIRST_MESSAGE.md.
+
+5. Начни онбординг в этом же треде.
+
+Важные правила:
+- этот тред называется `EGE | onboarding`;
+- этот тред только для клонирования, запуска и онбординга;
+- диагностику не начинай здесь;
+- после онбординга попроси меня создать новый тред `EGE | diagnostic | YYYY-MM-DD`;
+- пиши по-русски.
+```
+
+Replace `<GITHUB_REPO_URL>` with the real GitHub repository URL before sending the prompt.
+
 Рабочее пространство для подготовки к ЕГЭ по профильной математике с помощью Codex.
 
 Цель репозитория: дать ученику готовую среду, где Codex проводит онбординг, стартовую диагностику, ведет по программе, проверяет решения, фиксирует ошибки и корректирует план по фактическому прогрессу.
@@ -28,7 +65,7 @@
 - банк задач ФИПИ;
 - файлы состояния ученика: профиль, журнал, ошибки, прогресс, план, диагностика.
 
-## Быстрый Старт
+## Быстрый Старт Если Репозиторий Уже Открыт
 
 1. Открой этот репозиторий в Codex.
 2. Создай новый тред.
